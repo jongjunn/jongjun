@@ -214,7 +214,8 @@ if (intake) {
   });
 }
 
-// Visit stats: GA4 loads only after the visitor agrees. ?ga=off on any page keeps this browser out (owner visits).
+// Visit stats: GA4 runs for every visitor from 2026-12-07 (7-day notice on the privacy page).
+// Refusing on the privacy page, or ?ga=off on any page (owner visits), keeps this browser out.
 const GA = 'G-LZLZZ95P14';
 const gaChoice = {
   get() { try { return localStorage.getItem('zikru-ga'); } catch { return null; } },
@@ -232,22 +233,11 @@ function startGA() {
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
   document.head.append(s);
 }
-if (gaChoice.get() === 'yes') startGA();
-else if (!gaChoice.get()) {
-  const root = $('link[rel=icon]').getAttribute('href').replace('favicon.svg', '');
-  const bar = document.createElement('div');
-  bar.className = 'ga-bar';
-  bar.setAttribute('role', 'region');
-  bar.setAttribute('aria-label', '방문 통계 동의');
-  bar.innerHTML = `<p>사이트 개선을 위해 방문 통계(Google Analytics)를 써도 될까요? 거부해도 모든 기능을 똑같이 쓸 수 있습니다. <a class="link" href="${root}privacy/#part-2">방문 통계 처리 방식 보기</a></p><div><button class="outline" type="button" data-ga="no">거부</button><button class="btn" type="button" data-ga="yes">동의</button></div>`;
-  bar.addEventListener('click', e => {
-    const pick = e.target.closest('[data-ga]');
-    if (!pick) return;
-    gaChoice.set(pick.dataset.ga);
-    bar.remove();
-    if (pick.dataset.ga === 'yes') startGA();
-  });
-  document.body.append(bar);
-}
-$$('[data-ga-reset]').forEach(b => b.addEventListener('click', () => { gaChoice.clear(); location.reload(); }));
+const GA_FROM = Date.parse('2026-12-07T00:00:00+09:00');
+if (gaChoice.get() === 'yes' || (gaChoice.get() !== 'no' && Date.now() >= GA_FROM)) startGA();
+$$('[data-ga-reset]').forEach(b => {
+  const off = gaChoice.get() === 'no';
+  b.textContent = off ? '방문 통계 다시 허용' : '이 브라우저에서 방문 통계 거부';
+  b.addEventListener('click', () => { if (off) gaChoice.clear(); else gaChoice.set('no'); location.reload(); });
+});
 })();
