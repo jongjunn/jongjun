@@ -214,7 +214,7 @@ if (intake) {
   });
 }
 
-// Visit stats: GA4 runs for every visitor from 2026-12-07 (7-day notice on the privacy page).
+// Visit stats: GA4 runs for every visitor.
 // Refusing on the privacy page, or ?ga=off on any page (owner visits), keeps this browser out.
 const GA = 'G-LZLZZ95P14';
 const gaChoice = {
@@ -233,8 +233,7 @@ function startGA() {
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
   document.head.append(s);
 }
-const GA_FROM = Date.parse('2026-12-07T00:00:00+09:00');
-if (gaChoice.get() === 'yes' || (gaChoice.get() !== 'no' && Date.now() >= GA_FROM)) startGA();
+if (gaChoice.get() !== 'no') startGA();
 $$('[data-ga-reset]').forEach(b => {
   const off = gaChoice.get() === 'no';
   b.textContent = off ? '방문 통계 다시 허용' : '이 브라우저에서 방문 통계 거부';
