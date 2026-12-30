@@ -38,7 +38,7 @@
    "alternateName": "지크루",
    "logo": "https://zikru.kr/logo.svg",
    "url": "https://zikru.kr/",
-   "description": "ZIKRU(지크루)는 대한민국의 동네 가게·쇼핑몰을 대상으로 홈페이지를 제작하고, 검색과 AI 답변에 필요한 정보를 정리하는 1인 사업입니다. 개발자가 코드와 본문을 직접 수정합니다. 사이트, 도메인, 측정 원본은 고객에게 남으며 월 관리는 약정 없이 한 달씩 결제합니다.",
+   "description": "ZIKRU(지크루)는 대한민국의 동네 가게·쇼핑몰을 대상으로 홈페이지를 제작하고, 검색과 AI 답변에 필요한 정보를 정리하는 1인 사업입니다. 개발자가 코드와 본문을 직접 수정합니다. 엑셀 업무 자동화와 앱 오류 수정도 맡습니다. 사이트, 도메인, 측정 원본은 고객에게 남으며 월 관리는 약정 없이 한 달씩 결제합니다.",
    "areaServed": {
     "@type": "Country",
     "name": "대한민국"
@@ -48,7 +48,9 @@
     "홈페이지 제작",
     "SEO",
     "GEO",
-    "AEO"
+    "AEO",
+    "엑셀 업무 자동화",
+    "앱 오류 수정"
    ],
    "sameAs": [
     "https://www.instagram.com/zikru.kr/"
@@ -98,6 +100,28 @@
        "minPrice": 1990000,
        "priceCurrency": "KRW",
        "valueAddedTaxIncluded": false
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "엑셀 업무 자동화",
+      "description": "엑셀 파일 취합, 계산, 집계처럼 반복하는 일을 자동화하고 결제 전에 결과 화면을 보여드립니다.",
+      "url": "https://zikru.kr/#excel-automation",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 50000,
+       "priceCurrency": "KRW"
+      }
+     },
+     {
+      "@type": "Offer",
+      "name": "앱 오류 수정",
+      "description": "AI로 만들다 막힌 앱과 웹에서 오류 원인을 찾아 고칩니다. 결제 전에 원인과 금액을 알려드립니다.",
+      "url": "https://zikru.kr/#app-fix",
+      "priceSpecification": {
+       "@type": "PriceSpecification",
+       "minPrice": 50000,
+       "priceCurrency": "KRW"
       }
      }
     ]
@@ -224,6 +248,7 @@
 <h1 id="page-title">ChatGPT는 우리 가게를 <span>알고 있을까요?</span></h1>
 <p class="talk-intro"><a href="#closing">가게 이름과 이메일을 남겨주세요. AI가 뭐라고 답하는지 무료로 분석해 PDF로 보내고, 빠진 정보는 직접 고칩니다.</a></p>
 <p class="small talk-note">ZIKRU(지크루)는 대한민국의 동네 가게·쇼핑몰을 대상으로 홈페이지를 제작하고, 검색과 AI 답변에 필요한 정보를 정리하는 1인 사업입니다. 사이트와 도메인, 측정 원본은 사장님께 남고, 월 관리에 약정은 없습니다.</p>
+<p class="small talk-note"><a class="link" href="#excel-automation">엑셀 업무 자동화</a> · <a class="link" href="#app-fix">앱 오류 수정</a></p>
 <ol class="turns">
 <li class="turn" id="talk-read"><p class="ask" data-type>우리 동네에서 예약할 수 있는 카페 알려줘</p><p class="reply">이런 질문을 받으면 AI는 여러 곳에 적힌 글을 읽고 답합니다. 참고하는 곳은 AI마다 다릅니다.</p>
 <div class="turn-body"><ul class="sources" tabindex="0" aria-label="AI가 읽는 곳"><li class="source"><div class="source-head"><span class="tile" aria-hidden="true"><svg class="glyph" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9.5 10 3l7 6.5M5 8.5V17h10V8.5M8.5 17v-5h3v5"/></svg></span><strong class="source-name">홈페이지</strong><span class="chip">사장님이 씀</span></div><div class="quote"><p>… 영업시간은 <mark>10:00–19:00</mark>이고, 아메리카노는 <mark>4,500원</mark>입니다.</p></div></li><li class="source"><div class="source-head"><span class="tile" aria-hidden="true"><img src="assets/logos/naver-color.svg" alt="" width="20" height="20"></span><strong class="source-name">네이버 플레이스</strong><span class="chip">다름</span></div><div class="quote"><p>… 영업시간은 <mark>11:00–19:00</mark>입니다. 홈페이지에 적힌 시간과 다릅니다.</p></div></li><li class="source"><div class="source-head"><span class="tile" aria-hidden="true"><svg class="glyph" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17.5s5.5-5 5.5-9.5a5.5 5.5 0 0 0-11 0c0 4.5 5.5 9.5 5.5 9.5zM10 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg></span><strong class="source-name">지도와 블로그</strong><span class="chip">따로</span></div><div class="quote"><p>… 주소는 <mark>예시로 12</mark>, 블로그에는 <mark>건물 뒤에 2대 주차</mark>라고 적혀 있습니다.</p></div></li></ul>
@@ -291,6 +316,23 @@
 <p class="small">네이버 정보가 다르다면</p><h3>플레이스 정보 맞춤</h3><p class="route-desc">홈페이지와 네이버 플레이스의 영업시간, 주소, 가격을 맞춥니다. 블로그 글 발행이나 리뷰 작업은 하지 않습니다.</p><p class="route-price">39만원<span>AI 노출 세팅에 포함</span></p><a class="outline large" href="#closing">플레이스 확인하기<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></a></li><li class="route-card"><div class="screen" aria-hidden="true"><svg class="art" viewBox="-268.2 -290.8 536.5 588.9" aria-hidden="true" focusable="false"><defs><clipPath id="recordc0"><path d="M-191.0 136.9L3.2 167.1L191.0 63.9L-3.2 33.7Z"/></clipPath><linearGradient id="recordg1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#121212"/><stop offset="1" stop-color="#0f0f0f"/></linearGradient><linearGradient id="recordg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#191919"/><stop offset="1" stop-color="#151515"/></linearGradient><clipPath id="recordc3"><path d="M-208.2 32.1L-32.5 70.8L208.2 -22.6L32.5 -61.3Z"/></clipPath><linearGradient id="recordg4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f0f0f"/><stop offset="1" stop-color="#0d0d0d"/></linearGradient><linearGradient id="recordg5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1a1a1a"/><stop offset="1" stop-color="#171717"/></linearGradient><clipPath id="recordc6"><path d="M-220.3 -73.4L-67.5 -27.1L220.3 -108.3L67.5 -154.6Z"/></clipPath><linearGradient id="recordg7" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c0c0c"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient><linearGradient id="recordg8" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1c1c"/><stop offset="1" stop-color="#181818"/></linearGradient><linearGradient id="recordg9" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aaaaaa"/><stop offset="1" stop-color="#929292"/></linearGradient><linearGradient id="recordg10" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#dcdcdc"/></linearGradient></defs><path d="M-191.0 136.9L3.2 167.1L191.0 63.9L-3.2 33.7Z" fill="#242424" stroke="#242424" stroke-width=".8"/><path clip-path="url(#recordc0)" d="M-208.5 130.3L-32.8 169.0L207.9 75.6L32.2 36.9Z" opacity=".36"/><g transform="matrix(0.8829 0.1373 0.0000 0.9563 -191.0 136.9)"><rect width="220" height="90" fill="url(#recordg1)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="65.9" font-size="48.0" class="w650" fill="#bdbdbd">1주</text></g><g transform="matrix(0.4695 -0.2581 0.0000 0.9563 3.2 167.1)"><rect width="400" height="90" fill="url(#recordg2)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="67.3" font-size="52.0" class="w750" fill="#fff">질문 20개</text></g><path d="M-208.2 32.1L-32.5 70.8L208.2 -22.6L32.5 -61.3Z" fill="#242424" stroke="#242424" stroke-width=".8"/><path clip-path="url(#recordc3)" d="M-220.5 24.8L-67.7 71.1L220.0 -10.2L67.2 -56.5Z" opacity=".36"/><g transform="matrix(0.7986 0.1760 0.0000 0.9563 -208.2 32.1)"><rect width="220" height="90" fill="url(#recordg4)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="65.9" font-size="48.0" class="w650" fill="#bdbdbd">2주</text></g><g transform="matrix(0.6018 -0.2335 0.0000 0.9563 -32.5 70.8)"><rect width="400" height="90" fill="url(#recordg5)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="67.3" font-size="52.0" class="w750" fill="#fff">빠진 답</text></g><path d="M-220.3 -73.4L-67.5 -27.1L220.3 -108.3L67.5 -154.6Z" fill="#242424" stroke="#242424" stroke-width=".8"/><path clip-path="url(#recordc6)" d="M-227.6 -82.3L-104.6 -29.0L227.1 -94.4L104.0 -147.7Z" opacity=".36"/><g transform="matrix(0.6947 0.2103 0.0000 0.9563 -220.3 -73.4)"><rect width="220" height="90" fill="url(#recordg7)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="65.9" font-size="48.0" class="w650" fill="#bdbdbd">3주</text></g><g transform="matrix(0.7193 -0.2031 0.0000 0.9563 -67.5 -27.1)"><rect width="400" height="90" fill="url(#recordg8)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="67.3" font-size="52.0" class="w750" fill="#fff">인용한 출처</text></g><path d="M-227.3 -180.4L-104.3 -127.1L227.3 -192.5L104.3 -245.8Z" fill="#eeeeee" stroke="#eeeeee" stroke-width=".8"/><g transform="matrix(0.5592 0.2424 0.0000 0.9563 -227.3 -180.4)"><rect width="220" height="90" fill="url(#recordg9)" stroke="url(#recordg9)" stroke-width=".8"/><text x="22" y="65.9" font-size="48.0" class="w650" fill="#2b2b2b">4주</text></g><g transform="matrix(0.8290 -0.1635 0.0000 0.9563 -104.3 -127.1)"><rect width="400" height="90" fill="url(#recordg10)" stroke="url(#recordg10)" stroke-width=".8"/><text x="22" y="67.3" font-size="52.0" class="w750" fill="#000">답변 원문</text></g></svg></div>
 <p class="small">계속 확인하고 싶다면</p><h3>월 관리</h3><p class="route-desc">질문 20개를 ChatGPT와 Claude에 매주 묻고 매달 원문과 출처를 보고합니다. 바뀐 영업 정보와 가격은 사이트에 반영합니다.</p><p class="route-price">월 19만원<span>약정 없음</span></p><a class="outline large" href="#closing">월 관리 문의하기<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></a></li><li class="route-card"><div class="screen" aria-hidden="true"><svg class="art" viewBox="-299.9 -249.5 599.7 538.7" aria-hidden="true" focusable="false"><defs><linearGradient id="shopg0" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b0b0b"/><stop offset="1" stop-color="#090909"/></linearGradient><linearGradient id="shopg1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1c1c"/><stop offset="1" stop-color="#181818"/></linearGradient><linearGradient id="shopg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#060606"/><stop offset="1" stop-color="#050505"/></linearGradient><linearGradient id="shopg3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c1c1c"/><stop offset="1" stop-color="#181818"/></linearGradient><linearGradient id="shopg4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bababa"/><stop offset="1" stop-color="#a0a0a0"/></linearGradient><linearGradient id="shopg5" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdfdfd"/><stop offset="1" stop-color="#d9d9d9"/></linearGradient></defs><path d="M-254.1 60.1L-70.4 121.9L254.1 39.4L70.4 -22.4Z" fill="#242424" stroke="#242424" stroke-width=".8"/><g transform="matrix(0.6561 0.2207 0.0000 0.9563 -254.1 60.1)"><rect width="280" height="132" fill="url(#shopg0)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="87.1" font-size="44.0" class="w650" fill="#bdbdbd">11.02</text></g><g transform="matrix(0.7547 -0.1918 0.0000 0.9563 -70.4 121.9)"><rect width="430" height="132" fill="url(#shopg1)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="89.3" font-size="50.0" class="w750" fill="#fff">배송비 무료</text></g><path d="M-225.5 -58.6L-109.1 2.7L202.3 -47.7L85.9 -109.1Z" fill="#242424" stroke="#242424" stroke-width=".8"/><g transform="matrix(0.4848 0.2557 0.0000 0.9563 -225.5 -58.6)"><rect width="240" height="106" fill="url(#shopg2)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="73.1" font-size="44.0" class="w650" fill="#bdbdbd">11.15</text></g><g transform="matrix(0.8746 -0.1417 0.0000 0.9563 -109.1 2.7)"><rect width="356" height="106" fill="url(#shopg3)" stroke="#fff" stroke-opacity=".3" vector-effect="non-scaling-stroke"/><text x="22" y="75.2" font-size="50.0" class="w750" fill="#fff">재고 12개</text></g><path d="M-176.4 -145.5L-33.3 -102.1L189.7 -165.1L46.6 -208.4Z" fill="#eeeeee" stroke="#eeeeee" stroke-width=".8"/><g transform="matrix(0.7193 -0.2031 0.6947 0.2103 -176.4 -145.5)"><rect x="136.4" width="37.2" height="206" fill="#1a1a1a"/></g><g transform="matrix(0.6947 0.2103 0.0000 0.9563 -176.4 -145.5)"><rect width="206" height="100" fill="url(#shopg4)" stroke="url(#shopg4)" stroke-width=".8"/><text x="22" y="69.8" font-size="44.0" class="w650" fill="#2b2b2b">11.18</text></g><g transform="matrix(0.7193 -0.2031 0.0000 0.9563 -33.3 -102.1)"><rect width="310" height="100" fill="url(#shopg5)" stroke="url(#shopg5)" stroke-width=".8"/><text x="22" y="73.4" font-size="54.0" class="w750" fill="#000">반품 7일</text></g></svg></div>
 <p class="small">온라인으로 판매한다면</p><h3>쇼핑몰 제작과 GEO</h3><p class="route-desc">가격, 재고, 배송비를 날짜별로 남기고 반품 정책은 바뀔 때마다 보관합니다. AI 봇 방문 기록도 포함합니다.</p><p class="route-price">199만원부터<span>상품 30개, 1회</span></p><a class="outline large" href="#closing">쇼핑몰 문의하기<svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 11.5l7-7M5.5 4.5h6v6"/></svg></a></li></ul>
+</div></section>
+
+<section class="sec" aria-labelledby="software-services-title"><div class="wrap">
+<h2 id="software-services-title">엑셀 자동화와 앱 수정</h2>
+<p class="intro">반복하는 작업이나 오류가 생기는 상황을 <a class="link" href="https://www.instagram.com/zikru.kr/">인스타그램으로 알려주세요</a>.</p>
+<ul class="route-grid">
+<li class="route-card" id="excel-automation">
+<h3>엑셀 업무 자동화</h3>
+<p class="route-desc">매번 손으로 하는 파일 취합, 매출과 입금 대조, 견적서 만들기를 자동화합니다. 쓰시는 파일로 만든 결과 화면을 결제 전에 보여드립니다. 프로그램은 크롬이나 엣지에서 설치 없이 열 수 있습니다.</p>
+<p class="route-price">5만원부터<span>파일 양식 1종, 작업 1개 기준</span></p>
+</li>
+<li class="route-card" id="app-fix">
+<h3>앱 오류 수정</h3>
+<p class="route-desc">AI로 만들다 막힌 앱과 웹의 흰 화면, 로그인 오류, 저장 문제를 고칩니다. 오류 화면과 코드를 보고 결제 전에 원인과 금액을 알려드립니다. 수정한 코드와 무엇을 바꿨는지 설명도 드립니다.</p>
+<p class="route-price">5만원부터<span>오류 증상 1개 기준</span></p>
+</li>
+</ul>
 </div></section>
 
 <section class="sec" id="blog" aria-labelledby="blog-title"><div class="wrap">
